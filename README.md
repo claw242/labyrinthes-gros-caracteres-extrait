@@ -2,7 +2,7 @@
 
 4 labyrinthes gratuits, un par page, avec des murs bien marqués : 2 faciles, 1 moyen, 1 difficile.
 
-**[Télécharger le PDF à imprimer](labyrinthes-extrait.pdf)** (choisir « ajuster à la page » sur une feuille A4).
+**[Télécharger le PDF à imprimer](01-labyrinthes-extrait.pdf)** (choisir « ajuster à la page » sur une feuille A4).
 
 Entrez par DÉPART, en haut, et cherchez le chemin jusqu'à ARRIVÉE, en bas. Un crayon suffit.
 
